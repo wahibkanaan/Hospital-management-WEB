@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    }
+    body{
+    background-image: url(profileA.jpg);  
+    -webkit-background-size:cover;
+    background-size:cover;
+    background-position: center center;
+    height: 100vh;
+	
+    }
+    img{
+        width: 50px;
+        position: absolute;
+        top: 17px;
+        left: 40px;
+    
+    }
+    
+    .wrapper{
+    width: 860px; 
+    margin: 0 auto;
+	padding-bottom:10%;
+    }
+    
+    .wrapper ul{
+    list-style: none;
+    margin-top: 2%;
+	
+    }
+    .wrapper ul li {
+    background: #4ac9b8;
+    width: 170px;
+    border: 1px solid #fff;
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
+    float: left;
+    color: #fff;
+    font-size: 16px;
+    position: relative;
+    text-transform: uppercase;
+    font-weight: bold;
+    cursor: pointer;
+    }
+    .wrapper ul li a{
+        color: #fff;
+        border: none;
+        text-decoration: none;
+    }
+    .wrapper ul li:hover{
+     background: #053a31;
+    }
+    
+    .wrapper ul ul{
+    display: none;
+    }
+    .wrapper ul li:hover > ul{
+    display: block;
+    }
+    .wrapper ul ul ul{
+    margin-left: 170px;
+    top: 0;
+    position: absolute;
+    }
+
+input[type=text], select{
+	width:25%;
+	padding:20px 20px;
+	margin:8px 0;
+	display:inline-block;
+	border:1px solid black;
+	border-radius:4px;
+	box-sizing:border-box;
+}
+input[type=submit]{
+	width:25%;
+	background:rgb(9, 83, 117);
+	color:white;
+	padding:14px 20px;
+	margin:8px 0 ;
+	border:none;
+	border-radius:4px;
+	cursor:pointer;
+}
+input[type=submit]:hover{
+background: #000;
+}
+
